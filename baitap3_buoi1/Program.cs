@@ -1,6 +1,6 @@
 ﻿using System.Globalization;
 using System.Text;
-using Lab01_03;
+using baitap3_buoi1;
 
 Console.OutputEncoding = Encoding.UTF8;
 Console.InputEncoding = Encoding.UTF8;
